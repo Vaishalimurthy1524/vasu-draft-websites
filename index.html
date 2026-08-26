@@ -8,9 +8,23 @@
   <link rel="stylesheet" href="style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
 </head>
 <body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <div class="logo-icon">V</div>
+        <div class="logo-text">
+          <span class="logo-vasu">VASU</span> <span class="logo-draft">DRAFT</span>
+          <div class="logo-sub">DIGITAL SOLUTIONS</div>
+        </div>
+      </div>
+      <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+      <span class="preloader-text">Loading awesome things...</span>
+    </div>
+  </div>
 
   <!-- ===== NAVBAR ===== -->
   <nav class="navbar" id="navbar">
@@ -27,6 +41,7 @@
         <li><a href="#services">Services</a></li>
         <li><a href="#process">Process</a></li>
         <li><a href="#tech">Technologies</a></li>
+        <li><a href="#pricing">Pricing</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact" class="nav-cta">Contact Us</a></li>
       </ul>
@@ -47,7 +62,7 @@
           Digital Solutions<br />
           <span class="gradient-text">That Drive Real Growth</span>
         </h1>
-        <p class="hero-sub">Custom Websites. Smart Solutions. <span class="accent">Real Results.</span></p>
+        <p class="hero-sub">We Build <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span></p>
         <p class="hero-desc">We build modern websites and powerful digital solutions to help your business attract, engage, and succeed.</p>
         <div class="hero-btns">
           <a href="#contact" class="btn btn-primary">Let's Grow Together</a>
@@ -162,22 +177,22 @@
         </div>
         <div class="service-card">
           <div class="service-icon"><i class="fa-solid fa-calendar-check"></i></div>
-          <h3>Booking & Appointments</h3>
+          <h3>Booking &amp; Appointments</h3>
           <p>Smart booking systems to manage your business effortlessly and reduce no-shows.</p>
         </div>
         <div class="service-card">
           <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
-          <h3>SEO & Google Visibility</h3>
+          <h3>SEO &amp; Google Visibility</h3>
           <p>Rank higher, get discovered and grow your online presence with targeted SEO strategies.</p>
         </div>
         <div class="service-card">
           <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
-          <h3>Analytics & Reporting</h3>
+          <h3>Analytics &amp; Reporting</h3>
           <p>Data-driven insights to track performance and make smarter business decisions.</p>
         </div>
         <div class="service-card">
           <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-          <h3>Maintenance & Support</h3>
+          <h3>Maintenance &amp; Support</h3>
           <p>Ongoing support and updates to keep your website running smoothly, 24/7.</p>
         </div>
       </div>
@@ -192,42 +207,15 @@
         <h2>Perfect for <span class="gradient-text">Every Business</span></h2>
       </div>
       <div class="industries-grid">
-        <div class="industry-item">
-          <i class="fa-solid fa-utensils"></i>
-          <span>Restaurants</span>
-        </div>
-        <div class="industry-item">
-          <i class="fa-solid fa-hospital"></i>
-          <span>Clinics</span>
-        </div>
-        <div class="industry-item">
-          <i class="fa-solid fa-dumbbell"></i>
-          <span>Gyms</span>
-        </div>
-        <div class="industry-item">
-          <i class="fa-solid fa-scissors"></i>
-          <span>Salons</span>
-        </div>
-        <div class="industry-item">
-          <i class="fa-solid fa-house"></i>
-          <span>Real Estate</span>
-        </div>
-        <div class="industry-item">
-          <i class="fa-solid fa-graduation-cap"></i>
-          <span>Tuition Centers</span>
-        </div>
-        <div class="industry-item">
-          <i class="fa-solid fa-store"></i>
-          <span>Retail Stores</span>
-        </div>
-        <div class="industry-item">
-          <i class="fa-solid fa-plane"></i>
-          <span>Travel Agencies</span>
-        </div>
-        <div class="industry-item">
-          <i class="fa-solid fa-ellipsis"></i>
-          <span>And More...</span>
-        </div>
+        <div class="industry-item"><i class="fa-solid fa-utensils"></i><span>Restaurants</span></div>
+        <div class="industry-item"><i class="fa-solid fa-hospital"></i><span>Clinics</span></div>
+        <div class="industry-item"><i class="fa-solid fa-dumbbell"></i><span>Gyms</span></div>
+        <div class="industry-item"><i class="fa-solid fa-scissors"></i><span>Salons</span></div>
+        <div class="industry-item"><i class="fa-solid fa-house"></i><span>Real Estate</span></div>
+        <div class="industry-item"><i class="fa-solid fa-graduation-cap"></i><span>Tuition Centers</span></div>
+        <div class="industry-item"><i class="fa-solid fa-store"></i><span>Retail Stores</span></div>
+        <div class="industry-item"><i class="fa-solid fa-plane"></i><span>Travel Agencies</span></div>
+        <div class="industry-item"><i class="fa-solid fa-ellipsis"></i><span>And More...</span></div>
       </div>
     </div>
   </section>
@@ -276,7 +264,7 @@
         <div class="process-step">
           <div class="step-number">05</div>
           <div class="step-content">
-            <h3><i class="fa-solid fa-rocket"></i> Launch & Grow</h3>
+            <h3><i class="fa-solid fa-rocket"></i> Launch &amp; Grow</h3>
             <p>We launch your website and continue supporting your business growth long-term.</p>
           </div>
         </div>
@@ -293,55 +281,159 @@
         <p>Clean Code · Modern Design · Best Performance · More Leads · Higher Conversion</p>
       </div>
       <div class="tech-grid">
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" />
-          <span>HTML5</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
-          <span>CSS3</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
-          <span>JavaScript</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
-          <span>React</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" />
-          <span>Next.js</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
-          <span>Node.js</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
-          <span>MongoDB</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" />
-          <span>MySQL</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" />
-          <span>Tailwind CSS</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" />
-          <span>Firebase</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" />
-          <span>GitHub</span>
-        </div>
-        <div class="tech-item">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" />
-          <span>Vercel</span>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" /><span>HTML5</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" /><span>CSS3</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" /><span>JavaScript</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" /><span>React</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" /><span>Next.js</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" /><span>Node.js</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" /><span>MongoDB</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" /><span>MySQL</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" /><span>Tailwind CSS</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" /><span>Firebase</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" /><span>GitHub</span></div>
+        <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" /><span>Vercel</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Client Love</span>
+        <h2>What Our <span class="gradient-text">Clients Say</span></h2>
+        <p>Real feedback from real businesses we've helped grow.</p>
+      </div>
+      <div class="testimonials-slider" id="testimonialsSlider">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Vasu Draft transformed our salon's online presence completely. Bookings went up by 40% in the very first month. Absolutely outstanding work!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">PR</div>
+              <div><strong>Priya Reddy</strong><span>Owner, Priya's Beauty Salon</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Professional, fast, and they truly understood our vision. Our restaurant website now gets us new customers every single day. Highly recommend!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">AK</div>
+              <div><strong>Arjun Kumar</strong><span>Owner, Spice Garden Restaurant</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Our clinic's website is now clean, fast and patients can book appointments online 24/7. The team at Vasu Draft delivered beyond our expectations."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">DS</div>
+              <div><strong>Dr. Deepa Sharma</strong><span>Medical Director, HealthFirst Clinic</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"They built our e-commerce store from scratch. The design is beautiful, checkout is smooth and our sales have doubled since launch. Best investment ever!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">MN</div>
+              <div><strong>Meena Nair</strong><span>Founder, Bloom Fashion Boutique</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"We approached Vasu Draft for SEO and website revamp. Within 3 months, we were ranking on the first page of Google. Results speak for themselves!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">RV</div>
+              <div><strong>Rahul Verma</strong><span>CEO, Verma Real Estate</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Super responsive team, delivered the website on time and the support after launch has been excellent. Our gym memberships enquiries tripled!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">SK</div>
+              <div><strong>Suresh Kamath</strong><span>Owner, FitLife Gym</span></div>
+            </div>
+          </div>
         </div>
       </div>
+      <div class="testi-controls">
+        <button class="testi-btn" id="testiPrev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="testi-dots" id="testiDots"></div>
+        <button class="testi-btn" id="testiNext" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Pricing Plans</span>
+        <h2>Simple, Transparent <span class="gradient-text">Pricing</span></h2>
+        <p>No hidden fees. Choose a plan that fits your business. Every plan includes mobile-responsive design and lifetime support.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-tier">Starter</div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">8,999</span>
+          </div>
+          <div class="pricing-desc">Perfect for small businesses just getting started online.</div>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-circle-check"></i> 5-Page Website</li>
+            <li><i class="fa-solid fa-circle-check"></i> Mobile Responsive Design</li>
+            <li><i class="fa-solid fa-circle-check"></i> Contact Form</li>
+            <li><i class="fa-solid fa-circle-check"></i> Basic SEO Setup</li>
+            <li><i class="fa-solid fa-circle-check"></i> Google Maps Integration</li>
+            <li><i class="fa-solid fa-circle-check"></i> 3 Months Free Support</li>
+            <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> E-Commerce Features</li>
+            <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Booking System</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-full">Get Started</a>
+        </div>
+        <div class="pricing-card featured">
+          <div class="pricing-popular">Most Popular</div>
+          <div class="pricing-tier">Business</div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">18,999</span>
+          </div>
+          <div class="pricing-desc">Ideal for growing businesses that need a powerful online presence.</div>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-circle-check"></i> 10-Page Website</li>
+            <li><i class="fa-solid fa-circle-check"></i> Mobile Responsive Design</li>
+            <li><i class="fa-solid fa-circle-check"></i> Advanced Contact &amp; Lead Forms</li>
+            <li><i class="fa-solid fa-circle-check"></i> Full SEO Optimization</li>
+            <li><i class="fa-solid fa-circle-check"></i> Booking / Appointment System</li>
+            <li><i class="fa-solid fa-circle-check"></i> Google Analytics Setup</li>
+            <li><i class="fa-solid fa-circle-check"></i> WhatsApp Chat Integration</li>
+            <li><i class="fa-solid fa-circle-check"></i> 6 Months Free Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-full">Get Started</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-tier">Premium</div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">34,999</span>
+          </div>
+          <div class="pricing-desc">Full-featured solution for established businesses ready to scale.</div>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-circle-check"></i> Unlimited Pages</li>
+            <li><i class="fa-solid fa-circle-check"></i> E-Commerce Store</li>
+            <li><i class="fa-solid fa-circle-check"></i> Payment Gateway Integration</li>
+            <li><i class="fa-solid fa-circle-check"></i> Advanced SEO + Blog</li>
+            <li><i class="fa-solid fa-circle-check"></i> Custom Booking System</li>
+            <li><i class="fa-solid fa-circle-check"></i> CRM &amp; Analytics Dashboard</li>
+            <li><i class="fa-solid fa-circle-check"></i> Priority 24/7 Support</li>
+            <li><i class="fa-solid fa-circle-check"></i> 12 Months Free Maintenance</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-full">Get Started</a>
+        </div>
+      </div>
+      <p class="pricing-note"><i class="fa-solid fa-circle-info"></i> All prices are one-time. Need something custom? <a href="#contact">Let's talk →</a></p>
     </div>
   </section>
 
@@ -354,11 +446,11 @@
           <h2>Why Choose <span class="gradient-text">Vasu Draft?</span></h2>
           <ul class="why-list">
             <li><i class="fa-solid fa-circle-check"></i> Custom solutions tailored for your business</li>
-            <li><i class="fa-solid fa-circle-check"></i> User-friendly & mobile responsive design</li>
+            <li><i class="fa-solid fa-circle-check"></i> User-friendly &amp; mobile responsive design</li>
             <li><i class="fa-solid fa-circle-check"></i> SEO optimized for better visibility</li>
-            <li><i class="fa-solid fa-circle-check"></i> Fast delivery & on-time support</li>
+            <li><i class="fa-solid fa-circle-check"></i> Fast delivery &amp; on-time support</li>
             <li><i class="fa-solid fa-circle-check"></i> Affordable pricing with top quality</li>
-            <li><i class="fa-solid fa-circle-check"></i> Long-term support & maintenance</li>
+            <li><i class="fa-solid fa-circle-check"></i> Long-term support &amp; maintenance</li>
             <li><i class="fa-solid fa-circle-check"></i> 100% Client satisfaction</li>
           </ul>
           <a href="#contact" class="btn btn-primary">Start Your Project</a>
@@ -441,7 +533,6 @@
         <form class="contact-form" id="contactForm">
           <input type="hidden" name="access_key" value="12fd8714-c894-483c-8bdd-01a183b2c630" />
           <input type="hidden" name="subject" value="New Enquiry — Vasu Draft Digital Solutions" />
-          <input type="hidden" name="from_name" value="Vasu Draft Website" />
           <input type="checkbox" name="botcheck" style="display:none" />
           <div class="form-row">
             <div class="form-group">
@@ -505,7 +596,7 @@
             <li><a href="#home">Home</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#process">Process</a></li>
-            <li><a href="#tech">Technologies</a></li>
+            <li><a href="#pricing">Pricing</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
@@ -515,7 +606,7 @@
             <li><a href="#services">Website Design</a></li>
             <li><a href="#services">Web Development</a></li>
             <li><a href="#services">E-Commerce</a></li>
-            <li><a href="#services">SEO & Visibility</a></li>
+            <li><a href="#services">SEO &amp; Visibility</a></li>
             <li><a href="#services">Maintenance</a></li>
           </ul>
         </div>
@@ -528,10 +619,19 @@
       </div>
       <div class="footer-bottom">
         <p>© 2026 Vasu Draft Digital Solutions. All rights reserved.</p>
-        <p>Designed & Developed with <span style="color:#a855f7">♥</span> by Vasu Draft</p>
+        <p>Designed &amp; Developed with <span style="color:#a855f7">♥</span> by Vasu Draft</p>
       </div>
     </div>
   </footer>
+
+  <!-- ===== FLOATING BUTTONS ===== -->
+  <a href="https://wa.me/919886536817?text=Hi%20Vasu%20Draft!%20I'm%20interested%20in%20your%20web%20services." target="_blank" rel="noopener noreferrer" class="float-whatsapp" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="float-tooltip">Chat on WhatsApp</span>
+  </a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
 
   <script src="script.js"></script>
 </body>
